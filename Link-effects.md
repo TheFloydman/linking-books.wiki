@@ -25,9 +25,11 @@ Link effects are defined in datapacks in the "linkeffects" subfolder (`data/<mod
 
 ```json
 {
-    "type": "linkingbooks:mob_effect",
+  "type": "linkingbooks:mob_effect",
+  "options": {
     "effect": "minecraft:poison",
     "ticks": 200
+  }
 }
 ```
 
@@ -40,15 +42,15 @@ Link effects can be applied to written linking books using unshaped crafting rec
 
 ```json
 {
-    "type": "linkingbooks:link_effect",
-    "additional_ingredients": [
-        {
-            "item": "minecraft:lead"
-        }
-    ],
-    "link_effects":
-    [
-        "linkingbooks:tethered"
-    ]
+  "type": "linkingbooks:link_effect",
+  "additional_ingredients": [
+    {
+      "item": "minecraft:lead"
+    }
+  ],
+  "link_effects":
+  [
+    "linkingbooks:tethered"
+  ]
 }
 ```
