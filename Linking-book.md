@@ -3,7 +3,7 @@ A **_linking book_** is the namesake of this mod and an item used to travel betw
 # Obtaining
 Only _blank_ linking books can be crafted. They use an unshaped recipe that requires 1 leather, 1 [linking panel](Linking-panel), and 1 (optional) dye.
 
-<img src="https://github.com/TheFloydman/linking-books/blob/1.21-neoforge/web_images/recipe_blank_linking_book.gif?raw=true"  width="260" height="136">
+<img src="https://github.com/TheFloydman/linking-books/blob/1.21.1-neoforge/web_images/recipe_blank_linking_book.gif?raw=true"  width="260" height="136">
 
 To obtain a a written linking book, simply use a blank linking book in your main hand. It will convert into the written variant. This process cannot be reversed.
 
