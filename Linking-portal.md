@@ -1,4 +1,4 @@
-<img src="https://github.com/TheFloydman/linking-books/blob/1.21-neoforge/web_images/portal_comparison.png?raw=true"  height="270">
+<img src="https://github.com/TheFloydman/linking-books/blob/1.21.1-neoforge/web_images/portal_comparison.png?raw=true"  height="270">
 
 **_Linking portals_** are special portals made from [Nara](nara) and [link translators](Link-translator) that allow you to teleport to the same place as a [linking book](Linking-book). Just like Nether portals have frames made of obsidian, linking portals have frames made of nara. While they can face any direction, including up-and-down, and be any enclosed shape, they are limited in their total size.
 
