@@ -16,12 +16,14 @@ The tooltip for a written linking book contains information about what link effe
 More link effects can be easily added by mod developers or modpack curators.
 
 ### Link Effect Types
-Link effect types must be coded into your mod. These should be registered using `DeferredRegister` and `linkingbooks:linkeffecttypes` to refer to the registry. See the `LinkEffectTypes` class for reference.
+Link effect types must be hardcoded into your mod. Point a DeferredRegister to the Registry in `LinkEffectTypes`, then use DeferredHolders to register your own link effect types. See the `LinkEffectTypes` class for reference.
 
 Link effect types are the most generic form of link effects. Various link effects can share the same type. The purpose of the type is to define some common behavior. In the case of the included Mob Effect type, you can create different link effects that apply a potion-like effect for a specific amount of ticks.
 
+When implementing `LinkEffectType`, you will need to supply a Codec by overriding the `codec()` method. The Codec must be able to encode and decode the entire JSON. See `MobEffectLinkEffectType` for reference.
+
 ### Link Effects
-Link effects are defined in datapacks in the "linkeffects" subfolder (`data/<mod_id>/linkeffects`). Each JSON file should contain only one object, and the only required field in that object is `type`, which is a string referencing the ResourceLocation of a link effect type. Included types are `linkingbooks:basic` and `linkingbooks:mob_effect`. Additional fields are determined by the type. Here is a working example from the base mod:
+Link effects are defined in datapacks in the "linkeffect" subfolder (`data/<mod_id>/linkingbooks/linkeffect`). Each JSON file should contain only one object, and the only required field in that object is `type`, which is a string referencing the ResourceLocation of a link effect type. Included types are `linkingbooks:basic` and `linkingbooks:mob_effect`. The contents of the `options` field are determined by the type. Here is a working example from the base mod:
 
 ```json
 {
@@ -32,8 +34,6 @@ Link effects are defined in datapacks in the "linkeffects" subfolder (`data/<mod
   }
 }
 ```
-
-Extend the `fromJson` method in `LinkEffect.Type` to determine how the source JSON file will be converted into a link effect.
 
 Name your link effects in your lang file with the pattern: `linkEffect.<mod_id>.<link_effect_id>`. This is the name that will be displayed in written book tooltips. The ID of the link effect is the name of the source JSON file without the `.json` extension.
 
@@ -48,8 +48,7 @@ Link effects can be applied to written linking books using unshaped crafting rec
       "item": "minecraft:lead"
     }
   ],
-  "link_effects":
-  [
+  "link_effects": [
     "linkingbooks:tethered"
   ]
 }
