@@ -3,6 +3,7 @@
 # Items
 - [Linking Panel](Linking-panel)
 - [Linking Book](Linking-book)
+- [Relto Book](Relto-book)
 
 # Blocks
 - [Linking Lectern](Linking-lectern)
